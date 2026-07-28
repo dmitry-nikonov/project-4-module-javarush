@@ -23,5 +23,6 @@
         <mapping class="com.javarush.domain.CountryLanguage"/>
 
 
+
     </session-factory>
 </hibernate-configuration>

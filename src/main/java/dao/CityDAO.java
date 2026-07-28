@@ -1,6 +1,7 @@
 package dao;
 
 import domain.City;
+
 import org.hibernate.SessionFactory;
 import org.hibernate.query.Query;
 
