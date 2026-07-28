@@ -11,6 +11,7 @@ import java.util.Set;
 @NoArgsConstructor
 public class CityCountry {
 
+
     private Integer id;
 
     private String name;

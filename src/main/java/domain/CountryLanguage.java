@@ -18,6 +18,7 @@ import java.math.BigDecimal;
 @AllArgsConstructor
 public class CountryLanguage {
 
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")

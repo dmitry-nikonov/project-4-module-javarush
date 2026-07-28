@@ -3,6 +3,7 @@ import org.hibernate.SessionFactory;
 import org.hibernate.cfg.Configuration;
 
 @Slf4j
+
 public class HibernateUtil {
 
     // Единственный экземпляр фабрики сессий на всё приложение

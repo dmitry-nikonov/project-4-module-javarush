@@ -15,6 +15,7 @@ import lombok.Setter;
 @AllArgsConstructor
 public class City {
 
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
